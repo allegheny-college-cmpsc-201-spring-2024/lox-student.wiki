@@ -8,7 +8,7 @@ These resources assume completion of setup steps described in the [Getting Start
 
 The [Maven for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven) VSCode extension provides the `Maven` window in the following screen capture:
 
-![image](https://github.com/allegheny-college-cmpsc-201-spring-2024/lox/assets/1552764/c961b4aa-ea37-4dd0-90b3-8c7c6938f0ef)
+![image](https://github.com/allegheny-college-cmpsc-201-spring-2024/lox-student/assets/1552764/3dd7a1aa-c603-42bf-918c-092ae3f02165)
 
 For our work, we're only concerned with `3` steps:
 
