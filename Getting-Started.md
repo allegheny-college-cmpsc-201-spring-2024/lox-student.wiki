@@ -1,4 +1,4 @@
-![CMPSC 201 - Course Banner](https://github.com/allegheny-college-cmpsc-201-spring-2024/lox/assets/1552764/0d19b10c-887f-4d84-b490-df79bebca386)
+![image](https://github.com/allegheny-college-cmpsc-201-spring-2024/lox-student/assets/1552764/494a45fb-582c-4a1a-998f-a44069bfb4b5)
 
 # `CMPSC 201`: Programming Languages 
 
