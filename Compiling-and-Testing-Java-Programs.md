@@ -25,7 +25,7 @@ The above steps provide proof that the application does what the course _expects
 - Locate the `Favorites` section of the `Maven` extension window.
 - Click the `+` in the upper right corner of the `Maven` section title
 
-![image](https://github.com/allegheny-college-cmpsc-201-spring-2024/lox/assets/1552764/fbe74f59-8ad8-4da2-841e-19f5c11afb96)
+![image](https://github.com/allegheny-college-cmpsc-201-spring-2024/lox-student/assets/1552764/1cc74a76-4486-49bf-bb76-95fd2c2ef5a4)
 
 - This opens the VSCode Command Palette; in the text box, enter `exec:java`
 - Press `Enter`
