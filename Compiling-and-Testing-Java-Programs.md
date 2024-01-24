@@ -30,6 +30,6 @@ The above steps provide proof that the application does what the course _expects
 - This opens the VSCode Command Palette; in the text box, enter `exec:java`
 - Press `Enter`
 
-![image](https://github.com/allegheny-college-cmpsc-201-spring-2024/lox/assets/1552764/99558536-35e6-4528-b12a-5422acb290a6)
+![image](https://github.com/allegheny-college-cmpsc-201-spring-2024/lox-student/assets/1552764/c6e96417-449c-471a-b64b-6d34e1b34d68)
 
 The above steps add a "playable" execution step to your workflow and allow you to run the program without testing it to verify/debug functionality.
