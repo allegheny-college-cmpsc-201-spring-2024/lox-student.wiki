@@ -1,1 +1,1 @@
-![CMPSC 201 - Course Footer](https://github.com/allegheny-college-cmpsc-201-spring-2024/lox/assets/1552764/acb682a1-36d3-41fc-8b04-df2a3bccf13a)
+![image](https://github.com/allegheny-college-cmpsc-201-spring-2024/lox-student/assets/1552764/1e29e520-2e24-4b25-9935-35abfe50b27f)
